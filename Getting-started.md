@@ -18,7 +18,7 @@ For add ConfigHelper to your project, use a project manager like Maven or Gradle
 	<dependency>
 	    <groupId>com.github.DavidNery</groupId>
 	    <artifactId>ConfigHelper</artifactId>
-	    <version>-SNAPSHOT</version>
+	    <version>master-SNAPSHOT</version>
 	</dependency>
 </dependencies>
 ```
