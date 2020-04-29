@@ -8,7 +8,7 @@ Is very simple to load a YAML file to an object. Follow the instructions below
 1. Create a class that extends the `me.davidnery.confighelper.types.yaml.YAMLConfiguration` class
 2. \(Optional) Define the file name (with full or relative path) in constructor (default name is `config.yml`)
 3. \(Optional) Define if the file allow replace another if already exists a another file with same name in specified directory
-4. Create attributes in your class with the same type and name (case insensitive) with the YAML file and with annotation `@YAMLKey`
+4. Create attributes in your class with the same type and name (case insensitive) with the YAML file and with `@YAMLKey`annotation
 5. Load the config :)
 
 ----
@@ -26,7 +26,7 @@ public class Person extends YAMLConfiguration {
 	@YAMLKey
 	public int age;
 	
-	public MyYAMLObject() {
+	public Person() {
 		// The first parameter is the config file name (with relative or full path)
 		// The second parameter is if config can be replaced if already exists
 		super("/usr/me/Desktop/person.yml", true);
