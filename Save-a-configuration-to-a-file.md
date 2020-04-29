@@ -1,5 +1,6 @@
 # This page has two sections:
 1. [Save a object configuration to a file](#save-a-object-configuration-to-a-file)
+2. [Save a section object to a file](#save-a-section-object-to-a-file)
 
 ## Save a object configuration to a file
 Also is very simple to save a configuration object to a file. Lookthe instructions below
