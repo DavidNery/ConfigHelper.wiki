@@ -55,6 +55,8 @@ public class Main {
 
 }
 ```
+**NOTE:** I recommend you to use the singleton design pattern in your YAMLConfigurations or similar
+
 
 ## Loading a YAML file to section
 This load the file to a section project-object (a Hashmap<String, Object> with keys and values)
