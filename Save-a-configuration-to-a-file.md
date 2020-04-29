@@ -1,14 +1,14 @@
 # This page has two sections:
 1. [Save a object configuration to a file](#save-a-object-configuration-to-a-file)
 
-# Save a object configuration to a file
+## Save a object configuration to a file
 Also is very simple to save a configuration object to a file. Lookthe instructions below
 
 1. Create a class that extends the `me.davidnery.confighelper.types.yaml.YAMLConfiguration` class
 2. \(Optional) Define the file name (with full or relative path) in constructor (default name is `config.yml`)
 3. \(Optional) Define if the file allow replace another if already exists a another file with same name in specified directory
 4. Create attributes with `@YAMLKey` annotation in your class with the same type and name (in this case, case sensitive) that would you like in file
-6. Save the config :)
+5. Save the config :)
 
 ----
 
@@ -72,4 +72,37 @@ father:
 mother:
   name: Mother
   age: 50
+```
+
+## Save a section object to a file
+This save the content of class that extends `BaseSection` to a file
+
+1. Create a class that extends the `me.davidnery.confighelper.types.yaml.YAMLConfiguration` class
+2. \(Optional) Define the file name (with full or relative path) in constructor (default name is `config.yml`)
+3. \(Optional) Define if the file allow replace another if already exists a another file with same name in specified directory
+4. Save the section :)
+
+----
+
+See:
+```java
+import me.davidnery.confighelper.types.yaml.YAMLConfiguration;
+
+public class MyConfig extends YAMLConfiguration {
+
+	public MyConfig() { super("/usr/me/Desktop/section.yml", true); }
+
+}
+```
+
+### To save:
+```java
+public class Main {
+
+	public static void main(String ...  args) throws IOException {
+		BaseSection mySection = /* my section */;
+		new MyConfig().saveFromSection(mySection);
+	}
+
+}
 ```
