@@ -27,6 +27,7 @@ Complicated? See below:
 ```java
 import me.davidnery.confighelper.types.yaml.YAMLConfiguration;
 import me.davidnery.confighelper.annotations.yaml.YAMLKey;
+import me.davidnery.confighelper.annotations.yaml.YAMLSection;
 
 public class Person extends YAMLConfiguration {
 
